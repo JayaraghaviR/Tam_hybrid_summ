@@ -13,7 +13,7 @@ authors:
 version: 1.0.0
 date-released: 2026-01-01
 license: MIT
-repository-code: "https://github.com/<org>/<repo>"
+repository-code: "https://github.com/JayaraghaviR/Tam_hybrid_summ"
 keywords:
   - abstractive summarization
   - natural language inference
