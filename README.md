@@ -62,12 +62,6 @@ Requires a CUDA GPU for full-scale training; `scripts/run_quick_test.sh` runs th
 on a tiny subset on CPU in a few minutes, to validate the pipeline end-to-end before
 committing to a full run.
 
-## Quick start (smoke test, ~5 min on CPU)
-
-```bash
-bash scripts/run_quick_test.sh
-```
-
 ## Full pipeline
 
 ```bash
