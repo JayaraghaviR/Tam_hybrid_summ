@@ -1,0 +1,18 @@
+# mT5-small abstractive-ONLY baseline (no TF-IDF extraction) — used for comparison in Table-7
+model_name_or_path: google/mt5-small
+mode: abstractive
+max_source_length: 256
+max_target_length: 64
+learning_rate: 5.0e-5
+train_batch_size: 32
+eval_batch_size: 32
+num_train_epochs: 8
+warmup_ratio: 0.06
+weight_decay: 0.0
+eval_steps: 500
+save_steps: 500
+logging_steps: 100
+early_stopping_patience: 3
+seed: 42
+generation_num_beams: 4
+generation_max_length: 64

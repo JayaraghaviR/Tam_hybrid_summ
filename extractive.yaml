@@ -1,0 +1,4 @@
+# TF-IDF extractive sentence selection (paper Sec. 3.1)
+top_k_sentences: 3          # k in the paper — top-k TF-IDF ranked sentences per article
+min_sentence_chars: 8       # discard degenerate "sentences" shorter than this
+separator: " "               # how extracted sentences are joined (kept in original doc order)

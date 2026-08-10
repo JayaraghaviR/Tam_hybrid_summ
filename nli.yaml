@@ -1,0 +1,15 @@
+# IndicBERT fine-tuning on Tamil IndicXNLI (paper Sec. 3.2 "Tamil NLI For Factuality Scoring")
+model_name_or_path: ai4bharat/indic-bert
+max_seq_length: 256
+learning_rate: 3.0e-5
+train_batch_size: 32
+eval_batch_size: 64
+num_train_epochs: 5
+weight_decay: 0.01
+warmup_ratio: 0.06
+eval_strategy: epoch
+early_stopping_patience: 2
+seed: 42
+# label mapping used throughout the repo (matches the paper):
+# 0 = entailment, 1 = neutral, 2 = contradiction
+num_labels: 3
