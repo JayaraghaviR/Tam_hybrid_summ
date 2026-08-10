@@ -1,0 +1,34 @@
+{
+  "title": "Factuality-Aware Tamil Summarization with Natural Language Inference Evaluation and Hybrid Summarization",
+  "description": "Reference implementation: TF-IDF extractive + mT5-small abstractive hybrid summarization for Tamil XL-Sum, with an IndicBERT-based Tamil NLI factuality evaluator fine-tuned on Tamil IndicXNLI, plus ROUGE-L/NLI evaluation and SHAP explainability scripts.",
+  "creators": [
+    {
+      "name": "R., Jayaraghavi",
+      "affiliation": "PSG College of Technology"
+    },
+    {
+      "name": "L.S., Jayashree",
+      "affiliation": "PSG College of Technology"
+    }
+  ],
+  "keywords": [
+    "abstractive summarization",
+    "natural language inference",
+    "factuality",
+    "Tamil",
+    "low-resource NLP",
+    "mT5",
+    "IndicBERT",
+    "hybrid summarization"
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/csebuetnlp/xlsum",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}

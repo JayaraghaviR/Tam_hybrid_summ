@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Factuality-Aware Tamil Summarization with Natural Language Inference Evaluation and Hybrid Summarization"
+authors:
+  - family-names: "R."
+    given-names: "Jayaraghavi"
+    affiliation: "PSG College of Technology"
+    email: "231rzfx01@psgtech.ac.in"
+  - family-names: "L.S."
+    given-names: "Jayashree"
+    affiliation: "PSG College of Technology"
+    email: "lsj.cse@psgtech.ac.in"
+version: 1.0.0
+date-released: 2026-01-01
+license: MIT
+repository-code: "https://github.com/<org>/<repo>"
+keywords:
+  - abstractive summarization
+  - natural language inference
+  - factuality
+  - Tamil
+  - low-resource NLP
+  - mT5
+  - IndicBERT
