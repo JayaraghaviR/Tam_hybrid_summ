@@ -103,7 +103,7 @@ This runs, in order:
 
 ## Data
 
-- **XL-Sum (Tamil)**: Hasan et al., 2021 — <https://github.com/csebuetnlp/xlsum> (16,222
+- **XL-Sum (Tamil)**: Hasan et al., 2021 — <https://github.com/csebuetnlp/xl-sum> (16,222
   train / 2,027 validation / 2,027 test).
 - **IndicXNLI (Tamil)**: Aggarwal et al., 2023 — Tamil-translated XNLI
   (392,702 train / 2,490 validation / 5,010 test).
